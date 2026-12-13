@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="340" viewBox="0 0 460 340" fill="none">
+  <rect width="460" height="340" rx="16" fill="#ECE7FB"/>
+  <circle cx="230" cy="175" r="105" fill="#F8D57E"/>
+  <circle cx="185" cy="165" r="46" fill="#8D6E63"/>
+  <circle cx="275" cy="170" r="42" fill="#D7CCC8"/>
+  <circle cx="172" cy="158" r="5" fill="#2D2D2D"/>
+  <circle cx="198" cy="158" r="5" fill="#2D2D2D"/>
+  <ellipse cx="185" cy="172" rx="7" ry="5" fill="#2D2D2D"/>
+  <circle cx="263" cy="164" r="5" fill="#2D2D2D"/>
+  <circle cx="287" cy="164" r="5" fill="#2D2D2D"/>
+  <ellipse cx="275" cy="177" rx="6" ry="4" fill="#2D2D2D"/>
+  <text x="230" y="310" font-family="Poppins, Arial, sans-serif" font-size="14" fill="#2D2D2D" text-anchor="middle">PETWORLD Collection</text>
+</svg>

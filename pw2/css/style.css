@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #2D2D2D;
+  background-color: #FFFFFF;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #3366FF;
+  color: #FFFFFF;
+}
+
+.btn-accent {
+  background-color: #F8D57E;
+  color: #2D2D2D;
+}
+
+.topbar {
+  padding: 20px 0;
+  background-color: #FFFFFF;
+}
+
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #2D2D2D;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #2D2D2D;
+  font-weight: 500;
+}
+
+.hero {
+  background-color: #F7F5FD;
+  padding: 64px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #555555;
+  margin-bottom: 32px;
+  max-width: 460px;
+}
+
+.hero-media {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-media img {
+  max-width: 100%;
+  height: auto;
+}
+
+.brands {
+  padding: 40px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.brands-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #888888;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.features {
+  padding: 72px 0;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1 1 220px;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.feature-card img {
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #666666;
+}
+
+.testimonial {
+  background-color: #ECE7FB;
+  padding: 72px 0;
+}
+
+.testimonial-inner {
+  max-width: 760px;
+  text-align: center;
+}
+
+.testimonial blockquote {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.testimonial .author {
+  color: #666666;
+  font-size: 16px;
+}
+
+.cta {
+  background-color: #FCFAF5;
+  padding: 64px 0;
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.cta-text h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.cta-text p {
+  font-size: 18px;
+  color: #555555;
+  margin-bottom: 28px;
+  max-width: 440px;
+}
+
+.cta-media img {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-footer {
+  background-color: #FFFFFF;
+  padding: 56px 0 32px;
+  border-top: 1px solid #EEEEEE;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.footer-subscribe p {
+  margin: 16px 0 12px;
+  font-size: 16px;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe-form input {
+  padding: 12px 16px;
+  border: 1px solid #CCCCCC;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.footer-links h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555555;
+  font-size: 15px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid #EEEEEE;
+  font-size: 14px;
+  color: #666666;
+}
+
+.legal-links {
+  display: flex;
+  gap: 20px;
+}
+
+.legal-links a {
+  text-decoration: none;
+  color: #2D2D2D;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .hero-inner,
+  .cta-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+}
