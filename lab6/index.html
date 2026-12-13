@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №6</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Лабораторна робота №6</h1>
+    <nav>
+      <a href="../index.html">На головну</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="float-section">
+      <h2>Секція 1: Обтікання тексту</h2>
+      <div class="clearfix">
+        <img src="img/image.svg" alt="SVG зображення" class="float-left">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod, felis at porttitor convallis, velit nisi fringilla nunc, nec malesuada libero nulla sit amet neque. Ut et velit a sapien facilisis viverra sit amet a risus. Integer et velit nec odio tincidunt posuere et eget eros. Nullam auctor sapien nec ligula tincidunt, eget efficitur purus malesuada.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet.</p>
+      </div>
+
+      <div class="clearfix">
+        <img src="img/image.svg" alt="SVG зображення" class="float-right">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur lobortis id lorem id bibendum. Ut id consectetur magna. Quisque volutpat augue enim, pulvinar lobortis nibh lacinia at. Vestibulum nec erat ut mi sollicitudin porttitor id sit amet risus.</p>
+        <p>Nam tempus vel odio vitae aliquam. In imperdiet eros id lacus vestibulum vestibulum. Suspendisse fermentum sem sagittis ante venenatis egestas quis vel justo. Maecenas semper suscipit nunc, sed aliquam sapien convallis eu.</p>
+      </div>
+    </section>
+
+    <section class="columns-section">
+      <h2>Секція 2: Багатоколонковий макет</h2>
+      <div class="multi-column">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.</p>
+        <p>Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh.</p>
+        <p>Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet.</p>
+      </div>
+    </section>
+
+    <section class="modal-section">
+      <h2>Секція 3: Модальне вікно - email</h2>
+      <button type="button" id="openModalBtn" class="btn">Підписатися</button>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada.</p>
+      <p>Nullam ac erat ante. Curabitur tincidunt lacus sit amet libero dictum, in suscipit libero aliquam. Suspendisse auctor sapien nec ligula dictum, eget efficitur purus malesuada.</p>
+    </section>
+  </main>
+
+  <div id="emailModal" class="modal-overlay">
+    <div class="modal-window">
+      <button type="button" id="closeModalBtn" class="modal-close">&times;</button>
+      <form id="emailForm" action="#" method="post">
+        <label for="modalEmail">Введіть вашу електронну пошту:</label>
+        <div class="modal-row">
+          <input type="email" id="modalEmail" name="email" required>
+          <button type="submit" class="btn">Зберегти</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>©Copyright 2026 by Маркіян. All rights reversed.</p>
+  </footer>
+
+  <script>
+    const modal = document.getElementById('emailModal');
+    const openBtn = document.getElementById('openModalBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+
+    openBtn.addEventListener('click', function () {
+      modal.style.display = 'flex';
+    });
+
+    closeBtn.addEventListener('click', function () {
+      modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', function (e) {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+
+</body>
+</html>
