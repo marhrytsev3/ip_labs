@@ -38,11 +38,11 @@ Course.prototype.addStudent = function(student) {
   if (!this.students.includes(student.name)) {
     this.students.push(student.name);
     student.courses.push(this.title);
-    log("Студента " + student.name + " додано на курс "" + this.title + "".");
+    log("Студента " + student.name + " додано на курс «" + this.title + "».");
   }
 };
 Course.prototype.showStudents = function() {
-  return "Курс "" + this.title + "" (" + this.getCount("students") + " студ.): " +
+  return "Курс «" + this.title + "» (" + this.getCount("students") + " студ.): " +
     (this.students.length ? this.students.join(", ") : "немає");
 };
 
@@ -56,7 +56,7 @@ Teacher.prototype.constructor = Teacher;
 Teacher.prototype.addCourse = function(course) {
   if (!this.courses.includes(course.title)) {
     this.courses.push(course.title);
-    log("Викладач " + this.name + " веде курс "" + course.title + "".");
+    log("Викладач " + this.name + " веде курс «" + course.title + "».");
   }
 };
 
